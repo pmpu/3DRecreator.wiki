@@ -20,6 +20,9 @@
 <br />
 ![Add link](https://github.com/pmpu/3DRecreator/blob/master/wiki_src/AddLink.png?raw=true)
 <br />
+Правой кнопкой щёлкаем по привязанной ссылке, появившейся в обозревателе решений, и выбираем "копировать, если новее":
+<br />
+![Copy](https://github.com/pmpu/3DRecreator/blob/master/wiki_src/DLLProperties.png?raw=true)
 Запускаем код - и получаем работающую импортированную функцию!
 <br />
 ![Result](https://github.com/pmpu/3DRecreator/blob/master/wiki_src/CSresult.png?raw=true)
